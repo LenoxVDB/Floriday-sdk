@@ -7,6 +7,7 @@ use Lennord\FloridaySdk\Resources\BatchResource;
 use Lennord\FloridaySdk\Resources\DeliveryOrderResource;
 use Lennord\FloridaySdk\Resources\FulfillmentOrderResource;
 use Lennord\FloridaySdk\Resources\IdentitiesResource;
+use Lennord\FloridaySdk\Resources\MediaResource;
 use Lennord\FloridaySdk\Resources\TokenResource;
 use Lennord\FloridaySdk\Resources\TradeItemResource;
 use Lennord\FloridaySdk\Resources\WarehouseResource;
@@ -81,6 +82,14 @@ class FloridayConnector extends Connector
     public function delivery(): DeliveryOrderResource
     {
         return new DeliveryOrderResource($this);
+    }
+
+    /**
+     * Returns the media resource.
+     */
+    public function media(): MediaResource
+    {
+        return new MediaResource($this);
     }
 
     /**

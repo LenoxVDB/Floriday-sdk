@@ -8,6 +8,7 @@ use Lennord\FloridaySdk\Resources\BatchResource;
 use Lennord\FloridaySdk\Resources\DeliveryOrderResource;
 use Lennord\FloridaySdk\Resources\FulfillmentOrderResource;
 use Lennord\FloridaySdk\Resources\IdentitiesResource;
+use Lennord\FloridaySdk\Resources\MediaResource;
 use Lennord\FloridaySdk\Resources\TokenResource;
 use Lennord\FloridaySdk\Resources\TradeItemResource;
 use Lennord\FloridaySdk\Resources\WarehouseResource;
@@ -20,6 +21,7 @@ use Lennord\FloridaySdk\Resources\WarehouseResource;
  * @method static IdentitiesResource identity()
  * @method static FulfillmentOrderResource fulfillment()
  * @method static DeliveryOrderResource delivery()
+ * @method static MediaResource media()
  *
  * @see FloridayConnector
  */
